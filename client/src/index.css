@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* 3D Scene & Perspective container */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.perspective-1500 {
+  perspective: 1500px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+/* 3D Glassmorphism Cards */
+.card-3d {
+  background: linear-gradient(135deg, rgba(22, 45, 34, 0.85) 0%, rgba(13, 29, 21, 0.95) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.18);
+  box-shadow: 
+    0 15px 35px -10px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 1px 0 0 rgba(255, 255, 255, 0.15) inset;
+  backdrop-filter: blur(16px);
+  border-radius: 1.25rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-3d:hover {
+  transform: translateY(-4px) scale(1.01);
+  border-color: rgba(52, 211, 153, 0.4);
+  box-shadow: 
+    0 25px 45px -12px rgba(0, 0, 0, 0.6),
+    0 0 25px 3px rgba(16, 185, 129, 0.2),
+    0 1px 0 0 rgba(255, 255, 255, 0.25) inset;
+}
+
+/* 3D Gold Accent Cards */
+.card-3d-gold {
+  background: linear-gradient(135deg, rgba(38, 29, 13, 0.9) 0%, rgba(20, 16, 8, 0.95) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  box-shadow: 
+    0 15px 35px -10px rgba(0, 0, 0, 0.5),
+    0 0 20px 1px rgba(245, 158, 11, 0.15),
+    0 1px 0 0 rgba(255, 255, 255, 0.15) inset;
+  backdrop-filter: blur(16px);
+  border-radius: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.card-3d-gold:hover {
+  transform: translateY(-4px);
+  border-color: rgba(245, 158, 11, 0.5);
+  box-shadow: 
+    0 25px 45px -12px rgba(0, 0, 0, 0.6),
+    0 0 30px 4px rgba(245, 158, 11, 0.25);
+}
+
+/* 3D Elevated Button */
+.btn-3d-emerald {
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+  box-shadow: 
+    0 4px 0 #047857,
+    0 8px 20px rgba(16, 185, 129, 0.35),
+    0 1px 0 rgba(255, 255, 255, 0.3) inset;
+  transition: all 0.15s ease;
+}
+
+.btn-3d-emerald:hover {
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+  box-shadow: 
+    0 4px 0 #047857,
+    0 12px 24px rgba(16, 185, 129, 0.45),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+  transform: translateY(-1px);
+}
+
+.btn-3d-emerald:active {
+  transform: translateY(3px);
+  box-shadow: 
+    0 1px 0 #047857,
+    0 3px 8px rgba(16, 185, 129, 0.3),
+    0 1px 0 rgba(255, 255, 255, 0.2) inset;
+}
+
+/* 3D Gold Button */
+.btn-3d-gold {
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 
+    0 4px 0 #b45309,
+    0 8px 20px rgba(245, 158, 11, 0.35),
+    0 1px 0 rgba(255, 255, 255, 0.3) inset;
+  transition: all 0.15s ease;
+}
+
+.btn-3d-gold:hover {
+  background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+  box-shadow: 
+    0 4px 0 #b45309,
+    0 12px 24px rgba(245, 158, 11, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-3d-gold:active {
+  transform: translateY(3px);
+  box-shadow: 
+    0 1px 0 #b45309,
+    0 3px 8px rgba(245, 158, 11, 0.3);
+}
+
+/* 3D Floating Icon Pedestal */
+.pedestal-3d {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(5, 150, 105, 0.05) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  box-shadow: 
+    0 8px 16px -4px rgba(0, 0, 0, 0.4),
+    0 0 12px rgba(16, 185, 129, 0.2),
+    0 1px 0 rgba(255, 255, 255, 0.2) inset;
+  border-radius: 1rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #091710;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3d2f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* Ambient glow spheres */
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+}

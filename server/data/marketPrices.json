@@ -1,0 +1,335 @@
+{
+  "lastUpdated": "2026-08-18T10:00:00Z",
+  "baseRegion": "Peddapalli, Telangana",
+  "markets": [
+    { "id": "mandi-peddapalli", "name": "Peddapalli Agriculture Market Yard", "district": "Peddapalli", "distanceKm": 8 },
+    { "id": "mandi-karimnagar", "name": "Karimnagar APMC Mandi", "district": "Karimnagar", "distanceKm": 34 },
+    { "id": "mandi-warangal", "name": "Warangal Grain & Chilli Market", "district": "Warangal", "distanceKm": 72 },
+    { "id": "mandi-hyderabad", "name": "Bowenpally Wholesale Terminal", "district": "Hyderabad", "distanceKm": 185 }
+  ],
+  "prices": {
+    "crop-tomato": {
+      "cropName": "Tomato",
+      "currentAvgPrice": 25,
+      "bestObservedPrice": 28,
+      "minPrice": 20,
+      "maxPrice": 29,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+14.2%",
+      "demandSignal": "High",
+      "arrivalsToday": "520 Quintals",
+      "activityStatus": "Very Active",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 25, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Karimnagar APMC", "price": 27, "distanceKm": 34, "trend": "Rising" },
+        { "market": "Bowenpally Wholesale", "price": 29, "distanceKm": 185, "trend": "High Demand" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 21, "bestPrice": 23, "arrivals": 410 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 22, "bestPrice": 24, "arrivals": 430 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 22, "bestPrice": 25, "arrivals": 460 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 23, "bestPrice": 26, "arrivals": 480 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 24, "bestPrice": 27, "arrivals": 500 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 25, "bestPrice": 28, "arrivals": 510 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 25, "bestPrice": 29, "arrivals": 520 }
+      ]
+    },
+    "crop-maize": {
+      "cropName": "Maize",
+      "currentAvgPrice": 22,
+      "bestObservedPrice": 24,
+      "minPrice": 19,
+      "maxPrice": 24,
+      "unit": "₹/kg",
+      "priceTrend": "Stable",
+      "trendPercentage": "+1.8%",
+      "demandSignal": "Medium",
+      "arrivalsToday": "890 Quintals",
+      "activityStatus": "Steady",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 22, "distanceKm": 8, "trend": "Stable" },
+        { "market": "Warangal Market", "price": 23.5, "distanceKm": 72, "trend": "Active" },
+        { "market": "Karimnagar APMC", "price": 22.8, "distanceKm": 34, "trend": "Stable" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 21.5, "bestPrice": 23.0, "arrivals": 820 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 21.8, "bestPrice": 23.2, "arrivals": 840 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 22.0, "bestPrice": 23.5, "arrivals": 860 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 22.0, "bestPrice": 23.5, "arrivals": 850 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 22.2, "bestPrice": 23.8, "arrivals": 870 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 22.0, "bestPrice": 24.0, "arrivals": 880 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 22.0, "bestPrice": 24.0, "arrivals": 890 }
+      ]
+    },
+    "crop-groundnut": {
+      "cropName": "Groundnut",
+      "currentAvgPrice": 68,
+      "bestObservedPrice": 74,
+      "minPrice": 62,
+      "maxPrice": 75,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+8.5%",
+      "demandSignal": "High",
+      "arrivalsToday": "310 Quintals",
+      "activityStatus": "Active",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 68, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Karimnagar APMC", "price": 71, "distanceKm": 34, "trend": "Strong" },
+        { "market": "Warangal Market", "price": 73, "distanceKm": 72, "trend": "High Demand" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 63, "bestPrice": 68, "arrivals": 270 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 64, "bestPrice": 69, "arrivals": 280 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 65, "bestPrice": 70, "arrivals": 290 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 66, "bestPrice": 71, "arrivals": 300 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 67, "bestPrice": 72, "arrivals": 305 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 67.5, "bestPrice": 73, "arrivals": 310 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 68, "bestPrice": 74, "arrivals": 310 }
+      ]
+    },
+    "crop-cotton": {
+      "cropName": "Cotton",
+      "currentAvgPrice": 73,
+      "bestObservedPrice": 78,
+      "minPrice": 68,
+      "maxPrice": 80,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+6.2%",
+      "demandSignal": "High",
+      "arrivalsToday": "1420 Quintals",
+      "activityStatus": "Peak Trading",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 73, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Warangal Cotton Market", "price": 76, "distanceKm": 72, "trend": "Bullish" },
+        { "market": "Adilabad Cotton Yard", "price": 77.5, "distanceKm": 110, "trend": "High Demand" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 69, "bestPrice": 73, "arrivals": 1200 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 70, "bestPrice": 74, "arrivals": 1250 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 71, "bestPrice": 75, "arrivals": 1300 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 71.5, "bestPrice": 76, "arrivals": 1350 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 72, "bestPrice": 77, "arrivals": 1380 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 72.5, "bestPrice": 77.5, "arrivals": 1400 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 73, "bestPrice": 78, "arrivals": 1420 }
+      ]
+    },
+    "crop-paddy": {
+      "cropName": "Paddy (Rice)",
+      "currentAvgPrice": 24.5,
+      "bestObservedPrice": 26.5,
+      "minPrice": 22.0,
+      "maxPrice": 27.0,
+      "unit": "₹/kg",
+      "priceTrend": "Stable",
+      "trendPercentage": "+0.8%",
+      "demandSignal": "High",
+      "arrivalsToday": "2100 Quintals",
+      "activityStatus": "High Volume",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 24.5, "distanceKm": 8, "trend": "Stable" },
+        { "market": "Karimnagar Grain Mandi", "price": 25.2, "distanceKm": 34, "trend": "Active" },
+        { "market": "Nizamabad Terminal", "price": 26.0, "distanceKm": 95, "trend": "Steady" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 24.0, "bestPrice": 26.0, "arrivals": 1950 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 24.2, "bestPrice": 26.0, "arrivals": 2000 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 24.2, "bestPrice": 26.2, "arrivals": 2020 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 24.5, "bestPrice": 26.3, "arrivals": 2050 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 24.5, "bestPrice": 26.4, "arrivals": 2080 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 24.5, "bestPrice": 26.5, "arrivals": 2090 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 24.5, "bestPrice": 26.5, "arrivals": 2100 }
+      ]
+    },
+    "crop-chilli": {
+      "cropName": "Red Chilli",
+      "currentAvgPrice": 185,
+      "bestObservedPrice": 210,
+      "minPrice": 160,
+      "maxPrice": 220,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+18.3%",
+      "demandSignal": "High",
+      "arrivalsToday": "640 Quintals",
+      "activityStatus": "Very High Demand",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 185, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Warangal Chilli Hub", "price": 205, "distanceKm": 72, "trend": "Hot Market" },
+        { "market": "Khammam APMC", "price": 198, "distanceKm": 140, "trend": "Active" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 160, "bestPrice": 180, "arrivals": 520 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 165, "bestPrice": 188, "arrivals": 550 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 172, "bestPrice": 195, "arrivals": 580 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 178, "bestPrice": 200, "arrivals": 600 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 180, "bestPrice": 205, "arrivals": 615 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 182, "bestPrice": 208, "arrivals": 630 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 185, "bestPrice": 210, "arrivals": 640 }
+      ]
+    },
+    "crop-onion": {
+      "cropName": "Onion",
+      "currentAvgPrice": 18,
+      "bestObservedPrice": 21,
+      "minPrice": 14,
+      "maxPrice": 22,
+      "unit": "₹/kg",
+      "priceTrend": "Falling",
+      "trendPercentage": "-12.5%",
+      "demandSignal": "Low",
+      "arrivalsToday": "1800 Quintals",
+      "activityStatus": "Oversupply",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 18, "distanceKm": 8, "trend": "Falling" },
+        { "market": "Karimnagar APMC", "price": 19, "distanceKm": 34, "trend": "Falling" },
+        { "market": "Bowenpally Wholesale", "price": 20.5, "distanceKm": 185, "trend": "High Supply" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 23, "bestPrice": 26, "arrivals": 1200 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 22, "bestPrice": 25, "arrivals": 1350 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 21, "bestPrice": 24, "arrivals": 1500 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 20, "bestPrice": 23, "arrivals": 1620 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 19, "bestPrice": 22, "arrivals": 1700 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 18.5, "bestPrice": 21.5, "arrivals": 1750 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 18, "bestPrice": 21, "arrivals": 1800 }
+      ]
+    },
+    "crop-turmeric": {
+      "cropName": "Turmeric",
+      "currentAvgPrice": 145,
+      "bestObservedPrice": 162,
+      "minPrice": 130,
+      "maxPrice": 170,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+9.8%",
+      "demandSignal": "High",
+      "arrivalsToday": "480 Quintals",
+      "activityStatus": "Active Export Buying",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 145, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Nizamabad Turmeric Yard", "price": 158, "distanceKm": 95, "trend": "Strong" },
+        { "market": "Warangal Market", "price": 152, "distanceKm": 72, "trend": "Active" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 132, "bestPrice": 148, "arrivals": 400 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 135, "bestPrice": 150, "arrivals": 420 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 138, "bestPrice": 154, "arrivals": 440 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 140, "bestPrice": 156, "arrivals": 450 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 142, "bestPrice": 159, "arrivals": 465 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 144, "bestPrice": 160, "arrivals": 475 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 145, "bestPrice": 162, "arrivals": 480 }
+      ]
+    },
+    "crop-soybean": {
+      "cropName": "Soybean",
+      "currentAvgPrice": 44,
+      "bestObservedPrice": 48,
+      "minPrice": 40,
+      "maxPrice": 49,
+      "unit": "₹/kg",
+      "priceTrend": "Stable",
+      "trendPercentage": "+1.1%",
+      "demandSignal": "Medium",
+      "arrivalsToday": "720 Quintals",
+      "activityStatus": "Moderate",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 44, "distanceKm": 8, "trend": "Stable" },
+        { "market": "Adilabad APMC", "price": 46.5, "distanceKm": 110, "trend": "Active" },
+        { "market": "Nizamabad Yard", "price": 45.8, "distanceKm": 95, "trend": "Steady" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 43.5, "bestPrice": 47.0, "arrivals": 680 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 43.8, "bestPrice": 47.2, "arrivals": 690 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 44.0, "bestPrice": 47.5, "arrivals": 700 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 44.0, "bestPrice": 47.5, "arrivals": 710 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 44.2, "bestPrice": 47.8, "arrivals": 715 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 44.0, "bestPrice": 48.0, "arrivals": 720 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 44.0, "bestPrice": 48.0, "arrivals": 720 }
+      ]
+    },
+    "crop-gram": {
+      "cropName": "Chickpea (Gram)",
+      "currentAvgPrice": 58,
+      "bestObservedPrice": 63,
+      "minPrice": 54,
+      "maxPrice": 64,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+4.8%",
+      "demandSignal": "High",
+      "arrivalsToday": "390 Quintals",
+      "activityStatus": "Active",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 58, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Karimnagar APMC", "price": 61, "distanceKm": 34, "trend": "Strong" },
+        { "market": "Nizamabad Yard", "price": 62, "distanceKm": 95, "trend": "Active" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 55, "bestPrice": 60, "arrivals": 350 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 56, "bestPrice": 61, "arrivals": 360 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 56.5, "bestPrice": 61.5, "arrivals": 370 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 57, "bestPrice": 62, "arrivals": 375 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 57.5, "bestPrice": 62.5, "arrivals": 380 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 58, "bestPrice": 63, "arrivals": 385 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 58, "bestPrice": 63, "arrivals": 390 }
+      ]
+    },
+    "crop-wheat": {
+      "cropName": "Wheat",
+      "currentAvgPrice": 28,
+      "bestObservedPrice": 31,
+      "minPrice": 26,
+      "maxPrice": 32,
+      "unit": "₹/kg",
+      "priceTrend": "Stable",
+      "trendPercentage": "+0.5%",
+      "demandSignal": "Medium",
+      "arrivalsToday": "980 Quintals",
+      "activityStatus": "Steady",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 28, "distanceKm": 8, "trend": "Stable" },
+        { "market": "Hyderabad Wholesale", "price": 30.5, "distanceKm": 185, "trend": "Active" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 27.8, "bestPrice": 30.5, "arrivals": 940 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 28.0, "bestPrice": 30.8, "arrivals": 950 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 28.0, "bestPrice": 31.0, "arrivals": 960 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 28.2, "bestPrice": 31.0, "arrivals": 970 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 28.0, "bestPrice": 31.0, "arrivals": 975 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 28.0, "bestPrice": 31.0, "arrivals": 980 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 28.0, "bestPrice": 31.0, "arrivals": 980 }
+      ]
+    },
+    "crop-potato": {
+      "cropName": "Potato",
+      "currentAvgPrice": 24,
+      "bestObservedPrice": 27,
+      "minPrice": 21,
+      "maxPrice": 28,
+      "unit": "₹/kg",
+      "priceTrend": "Rising",
+      "trendPercentage": "+5.4%",
+      "demandSignal": "High",
+      "arrivalsToday": "1150 Quintals",
+      "activityStatus": "Active",
+      "marketComparison": [
+        { "market": "Peddapalli Mandi", "price": 24, "distanceKm": 8, "trend": "Rising" },
+        { "market": "Karimnagar APMC", "price": 25.5, "distanceKm": 34, "trend": "Active" },
+        { "market": "Bowenpally Wholesale", "price": 27, "distanceKm": 185, "trend": "High Demand" }
+      ],
+      "history7Days": [
+        { "day": "Day 1", "date": "12 Aug", "avgPrice": 22.5, "bestPrice": 25.0, "arrivals": 1050 },
+        { "day": "Day 2", "date": "13 Aug", "avgPrice": 23.0, "bestPrice": 25.5, "arrivals": 1080 },
+        { "day": "Day 3", "date": "14 Aug", "avgPrice": 23.5, "bestPrice": 26.0, "arrivals": 1100 },
+        { "day": "Day 4", "date": "15 Aug", "avgPrice": 23.8, "bestPrice": 26.5, "arrivals": 1120 },
+        { "day": "Day 5", "date": "16 Aug", "avgPrice": 24.0, "bestPrice": 26.8, "arrivals": 1140 },
+        { "day": "Day 6", "date": "17 Aug", "avgPrice": 24.0, "bestPrice": 27.0, "arrivals": 1145 },
+        { "day": "Today", "date": "18 Aug", "avgPrice": 24.0, "bestPrice": 27.0, "arrivals": 1150 }
+      ]
+    }
+  }
+}
